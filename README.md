@@ -1,6 +1,6 @@
 # Espresso Machine Parts Compatibility & Dimensions
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24708485.svg)](https://doi.org/10.5281/zenodo.24708485)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24708484.svg)](https://doi.org/10.5281/zenodo.24708484)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Machine-to-part fitment for **aftermarket** espresso replacement parts, published by
@@ -63,7 +63,7 @@ different seals. Everything here is **declared by the seller**, not inferred.
 If you use this dataset, please cite it as:
 
 > PartFixLab. (2026). *Espresso Machine Parts Compatibility & Dimensions*
-> (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24708485
+> (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24708484
 
 BibTeX:
 
@@ -74,14 +74,15 @@ BibTeX:
   year      = {2026},
   version   = {1.0.0},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24708485},
-  url       = {https://doi.org/10.5281/zenodo.24708485}
+  doi       = {10.5281/zenodo.24708484},
+  url       = {https://doi.org/10.5281/zenodo.24708484}
 }
 ```
 
-The DOI is stable across versions: later snapshots will publish a new version DOI
-under the same Zenodo record, and this concept DOI keeps resolving to the latest
-release.
+`10.5281/zenodo.24708484` is the **concept DOI** — it always resolves to the
+latest version. The v1.0.0 snapshot itself carries the version DOI
+`10.5281/zenodo.24708485`; use that one only if you need to pin the exact data
+this documentation was generated against.
 
 ## Attribution requirement
 
