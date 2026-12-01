@@ -1,5 +1,8 @@
 # Espresso Machine Parts Compatibility & Dimensions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24708485.svg)](https://doi.org/10.5281/zenodo.24708485)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Machine-to-part fitment for **aftermarket** espresso replacement parts, published by
 [PartFixLab](https://partfixlab.com).
 
@@ -60,7 +63,7 @@ different seals. Everything here is **declared by the seller**, not inferred.
 If you use this dataset, please cite it as:
 
 > PartFixLab. (2026). *Espresso Machine Parts Compatibility & Dimensions*
-> (v1.0.0) [Data set]. https://partfixlab.com/compatibility
+> (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24708485
 
 BibTeX:
 
@@ -70,13 +73,15 @@ BibTeX:
   title     = {Espresso Machine Parts Compatibility \& Dimensions},
   year      = {2026},
   version   = {1.0.0},
-  publisher = {PartFixLab},
-  url       = {https://partfixlab.com/compatibility}
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24708485},
+  url       = {https://doi.org/10.5281/zenodo.24708485}
 }
 ```
 
-A DOI will be minted on the first Zenodo release; the DOI supersedes the URL in
-the citation once available.
+The DOI is stable across versions: later snapshots will publish a new version DOI
+under the same Zenodo record, and this concept DOI keeps resolving to the latest
+release.
 
 ## Attribution requirement
 

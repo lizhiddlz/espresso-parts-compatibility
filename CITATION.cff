@@ -16,6 +16,9 @@ version: "1.0.0"
 date-released: "2026-12-01"
 license: "CC-BY-4.0"
 url: "https://partfixlab.com/compatibility"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24708485"
 keywords:
   - espresso
   - coffee machine parts
