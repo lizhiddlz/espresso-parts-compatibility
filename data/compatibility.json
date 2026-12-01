@@ -1,0 +1,3787 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-01T06:13:37.668Z",
+  "source_url": "https://partfixlab.com/compatibility",
+  "html_alternative": "https://partfixlab.com/compatibility",
+  "about": "Fitment data for espresso machine replacement parts sold by PartFixLab. Maps each machine series and model code to the parts confirmed to fit it, with measured dimensions where available. Aftermarket parts, not OEM parts.",
+  "trademark_notice": "All OEM brand and model names are trademarks of their respective owners and are used only to indicate compatibility. PartFixLab is an independent supplier of aftermarket replacement parts and is not affiliated with, or endorsed by, any machine manufacturer. No OEM part numbers are published here.",
+  "units": "All dimensions are millimeters (mm) unless a specification states otherwise. Prices in USD.",
+  "data_policy": [
+    "Only machines listed in each part's compatible_models field appear here. Nothing is inferred or added.",
+    "not_compatible_with lists exclusions stated explicitly by the seller; absence of a value means no exclusion is declared, not that compatibility is guaranteed.",
+    "Parts with universal_fit=true are barista tools that are not tied to one machine."
+  ],
+  "machine_notes": [
+    "Machine codes look alike: De'Longhi EC680 and EC155 take different group head seals, while EC680 and EC9335 share a seal but take different baskets. Check the model code, not the brand.",
+    "Breville is sold as a 54mm platform, but basket inner diameter measures about 53.3mm, so some 53mm tampers and distributors are listed as Breville-compatible."
+  ],
+  "counts": {
+    "machines": 35,
+    "parts_with_fitment": 28,
+    "universal_parts": 6,
+    "distinct_model_codes": 49
+  },
+  "machines": [
+    {
+      "series": "Bambino",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES450"
+      ],
+      "url": "/machines/bes450",
+      "part_slugs": [
+        "mhw-3bomber-yu-series-impact-tamper",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "54mm-magnetic-espresso-dosing-funnel-ring",
+        "53mm-espresso-puck-screen",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Bambino Plus",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES500",
+        "BEP501"
+      ],
+      "url": "/machines/bes500",
+      "part_slugs": [
+        "mhw-3bomber-yu-series-impact-tamper",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "54mm-magnetic-espresso-dosing-funnel-ring",
+        "53mm-espresso-puck-screen",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Barista Express",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES870",
+        "BES870XL"
+      ],
+      "url": "/machines/bes870",
+      "part_slugs": [
+        "lower-burr-felt-washer-breville-sage-grinders-sp0001575-8-pack",
+        "upper-burr-silicone-seal-breville-grinder",
+        "breville-single-dose-hopper-bellows-bes870-bes878-bes880",
+        "mhw-3bomber-yu-series-impact-tamper",
+        "breville-top-mat-bes870-bes880",
+        "breville-steam-wand-tip-upgrade",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "54mm-magnetic-espresso-dosing-funnel-ring",
+        "53mm-espresso-puck-screen",
+        "54mm-twist-lock-dosing-funnel-grinder-actuator-matte-black",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Barista Express Impress",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES876"
+      ],
+      "url": "/machines/bes876",
+      "part_slugs": [
+        "lower-burr-felt-washer-breville-sage-grinders-sp0001575-8-pack",
+        "upper-burr-silicone-seal-breville-grinder",
+        "breville-steam-wand-tip-upgrade",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "53mm-espresso-puck-screen",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Barista Express Old Edition",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES860",
+        "BES860XL"
+      ],
+      "url": "/machines/bes860",
+      "part_slugs": [
+        "mhw-3bomber-yu-series-impact-tamper",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "54mm-magnetic-espresso-dosing-funnel-ring",
+        "53mm-espresso-puck-screen",
+        "54mm-twist-lock-dosing-funnel-grinder-actuator-matte-black",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Barista Pro",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES878"
+      ],
+      "url": "/machines/bes878",
+      "part_slugs": [
+        "lower-burr-felt-washer-breville-sage-grinders-sp0001575-8-pack",
+        "upper-burr-silicone-seal-breville-grinder",
+        "breville-single-dose-hopper-bellows-bes870-bes878-bes880",
+        "mhw-3bomber-yu-series-impact-tamper",
+        "breville-steam-wand-tip-upgrade",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "54mm-magnetic-espresso-dosing-funnel-ring",
+        "53mm-espresso-puck-screen",
+        "54mm-twist-lock-dosing-funnel-grinder-actuator-matte-black",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Barista Touch",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES880"
+      ],
+      "url": "/machines/bes880",
+      "part_slugs": [
+        "lower-burr-felt-washer-breville-sage-grinders-sp0001575-8-pack",
+        "upper-burr-silicone-seal-breville-grinder",
+        "breville-single-dose-hopper-bellows-bes870-bes878-bes880",
+        "mhw-3bomber-yu-series-impact-tamper",
+        "breville-top-mat-bes870-bes880",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "54mm-magnetic-espresso-dosing-funnel-ring",
+        "53mm-espresso-puck-screen",
+        "54mm-twist-lock-dosing-funnel-grinder-actuator-matte-black",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Barista Touch Impress",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES881"
+      ],
+      "url": "/machines/bes881",
+      "part_slugs": [
+        "lower-burr-felt-washer-breville-sage-grinders-sp0001575-8-pack",
+        "upper-burr-silicone-seal-breville-grinder",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "53mm-espresso-puck-screen",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Duo-Temp Pro",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES810",
+        "BES810BSS",
+        "BES810XL"
+      ],
+      "url": "/machines/bes810",
+      "part_slugs": [
+        "mhw-3bomber-yu-series-impact-tamper",
+        "breville-steam-wand-tip-upgrade",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "54mm-magnetic-espresso-dosing-funnel-ring",
+        "53mm-espresso-puck-screen",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Infuser",
+      "family": "breville",
+      "brand": "Breville",
+      "model_codes": [
+        "BES840",
+        "BES840XL"
+      ],
+      "url": "/machines/bes840xl",
+      "part_slugs": [
+        "mhw-3bomber-yu-series-impact-tamper",
+        "breville-steam-wand-tip-upgrade",
+        "54mm-espresso-shower-screen-breville",
+        "54mm-silicone-backflush-cleaning-disc",
+        "54mm-stainless-steel-espresso-dosing-cup-breville",
+        "54mm-magnetic-espresso-dosing-funnel-ring",
+        "53mm-espresso-puck-screen",
+        "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+        "54mm-bottomless-portafilter-breville",
+        "adjustable-coffee-distributor-53mm-breville",
+        "54mm-stainless-steel-portafilter-basket-single-and-double",
+        "54mm-silicone-steam-ring-gasket-replacement-fits-breville"
+      ]
+    },
+    {
+      "series": "Classic EC",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC155",
+        "EC155M",
+        "EC702",
+        "EC221",
+        "ECO310"
+      ],
+      "url": "/machines/ec155",
+      "part_slugs": [
+        "delonghi-eco310-ec155-shower-screen-gasket-kit",
+        "51mm-pressurized-espresso-filter-basket",
+        "51mm-magnetic-espresso-dosing-funnel-ring-8-strong-magnets-anti-mess-fits-delonghi-51mm-portafilters"
+      ]
+    },
+    {
+      "series": "Dedica",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC680"
+      ],
+      "url": "/machines/ec680",
+      "part_slugs": [
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-pressurized-espresso-filter-basket",
+        "51mm-magnetic-espresso-dosing-funnel-ring-8-strong-magnets-anti-mess-fits-delonghi-51mm-portafilters",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "Dedica Arte",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC785",
+        "EC885"
+      ],
+      "url": "/machines/ec785",
+      "part_slugs": [
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-pressurized-espresso-filter-basket",
+        "51mm-magnetic-espresso-dosing-funnel-ring-8-strong-magnets-anti-mess-fits-delonghi-51mm-portafilters",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "Dedica Deluxe",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC685"
+      ],
+      "url": "/machines/ec685",
+      "part_slugs": [
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-pressurized-espresso-filter-basket",
+        "51mm-magnetic-espresso-dosing-funnel-ring-8-strong-magnets-anti-mess-fits-delonghi-51mm-portafilters",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "ECP Series",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "ECP3420",
+        "ECP3630"
+      ],
+      "url": "/machines/ecp3420",
+      "part_slugs": [
+        "delonghi-eco310-ec155-shower-screen-gasket-kit",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-pressurized-espresso-filter-basket",
+        "51mm-magnetic-espresso-dosing-funnel-ring-8-strong-magnets-anti-mess-fits-delonghi-51mm-portafilters"
+      ]
+    },
+    {
+      "series": "La Specialista Arte",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC9155"
+      ],
+      "url": "/machines/ec9155",
+      "part_slugs": [
+        "silicone-cleaning-bellows-lid-delonghi-ec9155-baratza-wpm",
+        "51mm-dosing-cup-delonghi-specialista",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "La Specialista Arte Evo",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC9255"
+      ],
+      "url": "/machines/ec9255",
+      "part_slugs": [
+        "silicone-cleaning-bellows-lid-delonghi-ec9155-baratza-wpm",
+        "51mm-dosing-cup-delonghi-specialista",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "La Specialista Maestro",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC9665"
+      ],
+      "url": "/machines/ec9665",
+      "part_slugs": [
+        "silicone-cleaning-bellows-lid-delonghi-ec9155-baratza-wpm",
+        "51mm-dosing-cup-delonghi-specialista",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "La Specialista Maestro Cold Brew",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC9865"
+      ],
+      "url": "/machines/ec9865",
+      "part_slugs": [
+        "silicone-cleaning-bellows-lid-delonghi-ec9155-baratza-wpm",
+        "51mm-dosing-cup-delonghi-specialista",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "La Specialista Opera",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC9115"
+      ],
+      "url": "/machines/ec9115",
+      "part_slugs": [
+        "51mm-dosing-cup-delonghi-specialista",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "La Specialista Prestigio",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC9335"
+      ],
+      "url": "/machines/ec9335",
+      "part_slugs": [
+        "silicone-cleaning-bellows-lid-delonghi-ec9155-baratza-wpm",
+        "51mm-dosing-cup-delonghi-specialista",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "La Specialista Touch",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC9455"
+      ],
+      "url": "/machines/ec9455",
+      "part_slugs": [
+        "51mm-dosing-cup-delonghi-specialista",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+        "delonghi-dedica-51mm-silicone-group-head-gasket"
+      ]
+    },
+    {
+      "series": "Stilosa",
+      "family": "delonghi",
+      "brand": "De'Longhi",
+      "model_codes": [
+        "EC260BK"
+      ],
+      "url": "/machines/ec260bk",
+      "part_slugs": [
+        "delonghi-eco310-ec155-shower-screen-gasket-kit",
+        "delonghi-steam-wand-nozzle-upgrade",
+        "51mm-pressurized-espresso-filter-basket",
+        "51mm-magnetic-espresso-dosing-funnel-ring-8-strong-magnets-anti-mess-fits-delonghi-51mm-portafilters"
+      ]
+    },
+    {
+      "series": "ECM - Synchronika / Classika / Mechanika",
+      "family": "e61",
+      "brand": "ECM",
+      "model_codes": [
+        "E61"
+      ],
+      "url": "/machines/ecm-e61",
+      "part_slugs": [
+        "58mm-e61-shower-screen-silicone-gasket-kit",
+        "e61-group-head-silicone-gasket-8mm"
+      ]
+    },
+    {
+      "series": "Lelit - Bianca / Mara X",
+      "family": "e61",
+      "brand": "Lelit",
+      "model_codes": [
+        "E61"
+      ],
+      "url": "/machines/lelit-e61",
+      "part_slugs": [
+        "58mm-e61-shower-screen-silicone-gasket-kit",
+        "e61-group-head-silicone-gasket-8mm"
+      ]
+    },
+    {
+      "series": "Other E61 Group Head Machine",
+      "family": "e61",
+      "brand": "Other",
+      "model_codes": [
+        "Contact Support"
+      ],
+      "url": "/machines/e61-other",
+      "part_slugs": [
+        "58mm-e61-shower-screen-silicone-gasket-kit",
+        "e61-group-head-silicone-gasket-8mm"
+      ]
+    },
+    {
+      "series": "Profitec - Pro 500 / Pro 600 / Pro 700",
+      "family": "e61",
+      "brand": "Profitec",
+      "model_codes": [
+        "E61"
+      ],
+      "url": "/machines/profitec-e61",
+      "part_slugs": [
+        "58mm-e61-shower-screen-silicone-gasket-kit",
+        "e61-group-head-silicone-gasket-8mm"
+      ]
+    },
+    {
+      "series": "Rocket - Apartamento / Giotto / Mozzafiato",
+      "family": "e61",
+      "brand": "Rocket",
+      "model_codes": [
+        "E61"
+      ],
+      "url": "/machines/rocket-e61",
+      "part_slugs": [
+        "58mm-e61-shower-screen-silicone-gasket-kit",
+        "e61-group-head-silicone-gasket-8mm"
+      ]
+    },
+    {
+      "series": "Sanremo / Quick Mill / Bezzera",
+      "family": "e61",
+      "brand": "Sanremo",
+      "model_codes": [
+        "E61 Standard"
+      ],
+      "url": "/machines/universal-e61",
+      "part_slugs": [
+        "58mm-e61-shower-screen-silicone-gasket-kit",
+        "e61-group-head-silicone-gasket-8mm"
+      ]
+    },
+    {
+      "series": "Encore",
+      "family": "other",
+      "brand": "PartFixLab",
+      "model_codes": [
+        "ZCG485"
+      ],
+      "url": "/machines/encore",
+      "part_slugs": [
+        "silicone-hopper-gasket-compatible-with-baratza-encore-virtuoso"
+      ]
+    },
+    {
+      "series": "Encore ESP / ESP Pro",
+      "family": "other",
+      "brand": "PartFixLab",
+      "model_codes": [
+        "ZCG495"
+      ],
+      "url": "/machines/encore-esp",
+      "part_slugs": [
+        "silicone-hopper-gasket-compatible-with-baratza-encore-virtuoso"
+      ]
+    },
+    {
+      "series": "Maestro / Maestro Plus",
+      "family": "other",
+      "brand": "PartFixLab",
+      "model_codes": [
+        "ZCG480",
+        "ZCG580"
+      ],
+      "url": "/machines/maestro",
+      "part_slugs": [
+        "silicone-hopper-gasket-compatible-with-baratza-encore-virtuoso"
+      ]
+    },
+    {
+      "series": "Oracle / Oracle Touch",
+      "family": "other",
+      "brand": "PartFixLab",
+      "model_codes": [
+        "BES980",
+        "BES980XL",
+        "BES990",
+        "BES990BSS"
+      ],
+      "url": "/machines/bes980",
+      "part_slugs": [
+        "lower-burr-felt-washer-breville-sage-grinders-sp0001575-8-pack"
+      ]
+    },
+    {
+      "series": "Preciso",
+      "family": "other",
+      "brand": "PartFixLab",
+      "model_codes": [
+        "ZCG685"
+      ],
+      "url": "/machines/preciso",
+      "part_slugs": [
+        "silicone-hopper-gasket-compatible-with-baratza-encore-virtuoso"
+      ]
+    },
+    {
+      "series": "Virtuoso / Virtuoso+",
+      "family": "other",
+      "brand": "PartFixLab",
+      "model_codes": [
+        "ZCG586",
+        "ZCG587"
+      ],
+      "url": "/machines/virtuoso",
+      "part_slugs": [
+        "silicone-hopper-gasket-compatible-with-baratza-encore-virtuoso"
+      ]
+    }
+  ],
+  "universal_parts": [
+    "magnetic-puck-screen-removal-tool",
+    "stainless-steel-coffee-bean-dosing-cup-tray",
+    "walnut-wood-espresso-bean-dosing-cellar-stand-set",
+    "walnut-wood-wdt-tool-espresso-distribution-tool",
+    "whisper-quiet-silicone-espresso-knock-box-tamping-station",
+    "ultimate-silicone-coffee-machine-mat-barista-station-organizer"
+  ],
+  "parts": [
+    {
+      "slug": "51mm-dosing-cup-delonghi-specialista",
+      "name": "51mm Dosing Cup for De'Longhi Specialista Series - Aluminum Coffee Catching Cup",
+      "url": "/products/51mm-dosing-cup-delonghi-specialista",
+      "price_usd": 19.99,
+      "currency": "USD",
+      "tags": [
+        "dosing cup",
+        "51mm dosing cup",
+        "delonghi accessories",
+        "delonghi specialista",
+        "coffee accessories",
+        "espresso tools"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "La Specialista Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9155"
+          ],
+          "url": "/machines/ec9155"
+        },
+        {
+          "series": "La Specialista Arte Evo",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9255"
+          ],
+          "url": "/machines/ec9255"
+        },
+        {
+          "series": "La Specialista Prestigio",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9335"
+          ],
+          "url": "/machines/ec9335"
+        },
+        {
+          "series": "La Specialista Maestro",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9665"
+          ],
+          "url": "/machines/ec9665"
+        },
+        {
+          "series": "La Specialista Touch",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9455"
+          ],
+          "url": "/machines/ec9455"
+        },
+        {
+          "series": "La Specialista Opera",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9115"
+          ],
+          "url": "/machines/ec9115"
+        },
+        {
+          "series": "La Specialista Maestro Cold Brew",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9865"
+          ],
+          "url": "/machines/ec9865"
+        }
+      ],
+      "fits_model_codes": [
+        "EC9155",
+        "EC9255",
+        "EC9335",
+        "EC9665",
+        "EC9455",
+        "EC9115",
+        "EC9865"
+      ],
+      "specifications": {
+        "Material": "Anodized Food-Grade Aluminum Alloy",
+        "Top Diameter": "50mm / 1.97\"",
+        "Height": "70mm / 2.75\"",
+        "Net Weight": "Approx. 128g (4.5 oz)",
+        "Available Colors": "Matte Black / Anodized Silver"
+      }
+    },
+    {
+      "slug": "51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+      "name": "51mm Hands-Free Espresso Dosing Funnel for De'Longhi La Specialista Series (EC9155, EC9255, EC9335, EC9665)",
+      "url": "/products/51mm-dosing-funnel-delonghi-la-specialista-ec9335-ec9155",
+      "price_usd": 22.99,
+      "currency": "USD",
+      "tags": [
+        "DeLonghi Espresso Accessories",
+        "51mm Dosing Funnel",
+        "La Specialista Arte",
+        "La Specialista Prestigio",
+        "La Specialista Maestro",
+        "Espresso Coffee Tools",
+        "Mess-Free Grinding",
+        "Aluminum Dosing Ring"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "La Specialista Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9155"
+          ],
+          "url": "/machines/ec9155"
+        },
+        {
+          "series": "La Specialista Arte Evo",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9255"
+          ],
+          "url": "/machines/ec9255"
+        },
+        {
+          "series": "La Specialista Prestigio",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9335"
+          ],
+          "url": "/machines/ec9335"
+        },
+        {
+          "series": "La Specialista Maestro",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9665"
+          ],
+          "url": "/machines/ec9665"
+        },
+        {
+          "series": "La Specialista Touch",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9455"
+          ],
+          "url": "/machines/ec9455"
+        },
+        {
+          "series": "La Specialista Opera",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9115"
+          ],
+          "url": "/machines/ec9115"
+        },
+        {
+          "series": "La Specialista Maestro Cold Brew",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9865"
+          ],
+          "url": "/machines/ec9865"
+        }
+      ],
+      "fits_model_codes": [
+        "EC9155",
+        "EC9255",
+        "EC9335",
+        "EC9665",
+        "EC9455",
+        "EC9115",
+        "EC9865"
+      ],
+      "specifications": {
+        "Material": "Premium Anodized Aluminum Alloy",
+        "Top Diameter": "67mm",
+        "Bottom Diameter": "57mm",
+        "Height": "30mm",
+        "Net Weight": "Approx. 70g",
+        "Available Colors": "Matte Black / Anodized Silver"
+      }
+    },
+    {
+      "slug": "51mm-magnetic-espresso-dosing-funnel-ring-8-strong-magnets-anti-mess-fits-delonghi-51mm-portafilters",
+      "name": "51mm Magnetic Espresso Dosing Funnel Ring (8 Strong Magnets, Anti-Mess, Fits De'Longhi & 51mm Portafilters)",
+      "url": "/products/51mm-magnetic-espresso-dosing-funnel-ring-8-strong-magnets-anti-mess-fits-delonghi-51mm-portafilters",
+      "price_usd": 17.99,
+      "currency": "USD",
+      "tags": [
+        "51mm dosing funnel",
+        "magnetic dosing ring",
+        "espresso dosing funnel 51mm",
+        "DeLonghi espresso accessories",
+        "Dedica EC680 EC685",
+        "espresso mess free",
+        "WDT funnel 51mm",
+        "espresso machine parts"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Dedica",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC680"
+          ],
+          "url": "/machines/ec680"
+        },
+        {
+          "series": "Dedica Deluxe",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC685"
+          ],
+          "url": "/machines/ec685"
+        },
+        {
+          "series": "Dedica Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC785"
+          ],
+          "url": "/machines/ec785"
+        },
+        {
+          "series": "Stilosa",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC260BK"
+          ],
+          "url": "/machines/ec260bk"
+        },
+        {
+          "series": "ECP Series",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "ECP3420",
+            "ECP3630"
+          ],
+          "url": "/machines/ecp3420"
+        },
+        {
+          "series": "Classic EC",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC155",
+            "EC155M",
+            "EC702"
+          ],
+          "url": "/machines/ec155"
+        }
+      ],
+      "fits_model_codes": [
+        "EC680",
+        "EC685",
+        "EC785",
+        "EC260BK",
+        "ECP3420",
+        "ECP3630",
+        "EC155",
+        "EC155M",
+        "EC702"
+      ],
+      "specifications": {
+        "Top Outer Diameter": "78 mm / 3.07 in",
+        "Height": "20 mm / 0.79 in",
+        "Net Weight": "65 g / 2.29 oz",
+        "Magnet Count": "8 High-Strength Neodymium Magnets",
+        "Material": "Anodized Aluminum Alloy]"
+      }
+    },
+    {
+      "slug": "51mm-pressurized-espresso-filter-basket",
+      "name": "51mm Pressurized Espresso Filter Basket with Removable Silicone Ring",
+      "url": "/products/51mm-pressurized-espresso-filter-basket",
+      "price_usd": 14.99,
+      "currency": "USD",
+      "tags": [
+        "51mm Portafilter",
+        "Pressurized Basket",
+        "Filter Basket",
+        "DeLonghi Accessories",
+        "Espresso Accessories",
+        "Crema Enhancer"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Dedica",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC680"
+          ],
+          "url": "/machines/ec680"
+        },
+        {
+          "series": "Dedica Deluxe",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC685"
+          ],
+          "url": "/machines/ec685"
+        },
+        {
+          "series": "Dedica Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC785",
+            "EC885"
+          ],
+          "url": "/machines/ec785"
+        },
+        {
+          "series": "Stilosa",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC260BK"
+          ],
+          "url": "/machines/ec260bk"
+        },
+        {
+          "series": "ECP Series",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "ECP3420",
+            "ECP3630"
+          ],
+          "url": "/machines/ecp3420"
+        },
+        {
+          "series": "Classic EC",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC155",
+            "EC155M",
+            "EC702"
+          ],
+          "url": "/machines/ec155"
+        }
+      ],
+      "fits_model_codes": [
+        "EC680",
+        "EC685",
+        "EC785",
+        "EC260BK",
+        "ECP3420",
+        "ECP3630",
+        "EC155",
+        "EC155M",
+        "EC702",
+        "EC885"
+      ],
+      "specifications": {
+        "Material": "Food-grade stainless steel and silicone",
+        "Size": "51mm inner diameter"
+      }
+    },
+    {
+      "slug": "delonghi-dedica-51mm-silicone-group-head-gasket",
+      "name": "51mm Silicone Group Head Gasket (58mm OD / 46mm ID) for De'Longhi Dedica & La Specialista",
+      "url": "/products/delonghi-dedica-51mm-silicone-group-head-gasket",
+      "price_usd": 11.99,
+      "currency": "USD",
+      "tags": [
+        "De'Longhi",
+        "Dedica",
+        "EC680",
+        "EC685",
+        "EC885",
+        "Group Head Gasket",
+        "Steam Ring",
+        "Silicone Seal",
+        "Espresso Replacement Parts",
+        "51mm Portafilter Parts"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Dedica",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC680"
+          ],
+          "url": "/machines/ec680"
+        },
+        {
+          "series": "Dedica Deluxe",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC685"
+          ],
+          "url": "/machines/ec685"
+        },
+        {
+          "series": "Dedica Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC785",
+            "EC885"
+          ],
+          "url": "/machines/ec785"
+        },
+        {
+          "series": "La Specialista Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9155"
+          ],
+          "url": "/machines/ec9155"
+        },
+        {
+          "series": "La Specialista Arte Evo",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9255"
+          ],
+          "url": "/machines/ec9255"
+        },
+        {
+          "series": "La Specialista Prestigio",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9335"
+          ],
+          "url": "/machines/ec9335"
+        },
+        {
+          "series": "La Specialista Maestro",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9665"
+          ],
+          "url": "/machines/ec9665"
+        },
+        {
+          "series": "La Specialista Touch",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9455"
+          ],
+          "url": "/machines/ec9455"
+        },
+        {
+          "series": "La Specialista Opera",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9115"
+          ],
+          "url": "/machines/ec9115"
+        },
+        {
+          "series": "La Specialista Maestro Cold Brew",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9865"
+          ],
+          "url": "/machines/ec9865"
+        }
+      ],
+      "fits_model_codes": [
+        "EC680",
+        "EC685",
+        "EC785",
+        "EC885",
+        "EC9155",
+        "EC9255",
+        "EC9335",
+        "EC9665",
+        "EC9455",
+        "EC9115",
+        "EC9865"
+      ],
+      "specifications": {
+        "Material": "Food-Grade Silicone",
+        "Outer Diameter (OD)": "58 mm",
+        "Inner Diameter (ID)": "46 mm",
+        "Thickness": "8 mm",
+        "Color": "Translucent White"
+      }
+    },
+    {
+      "slug": "53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+      "name": "53mm Calibrated Spring-Loaded Tamper & Walnut Tamping Station Set",
+      "url": "/products/53mm-calibrated-spring-loaded-coffee-tamper-walnut",
+      "price_usd": 34.99,
+      "currency": "USD",
+      "tags": [
+        "Breville 54mm Accessories",
+        "Coffee Tamper",
+        "Calibrated Tamper",
+        "Spring Loaded Tamper",
+        "Espresso Tools",
+        "Walnut Wood",
+        "Barista Gear",
+        "Coffee Leveler"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Contact Diameter": "53 mm",
+        "Outer Diameter": "60 mm",
+        "Base Material": "304 Stainless Steel",
+        "Base Pattern": "Concentric Ripple",
+        "Handle Material": "Solid Walnut",
+        "Station Length": "238 mm",
+        "Station Width": "100 mm",
+        "Station Height": "75 mm",
+        "Station Material": "Solid Walnut",
+        "Portafilter Sizes": "51 / 53 / 54 mm"
+      }
+    },
+    {
+      "slug": "53mm-espresso-puck-screen",
+      "name": "53mm Espresso Puck Screen (150µm Etched Filter)",
+      "url": "/products/53mm-espresso-puck-screen",
+      "price_usd": 14.99,
+      "currency": "USD",
+      "tags": [
+        "Puck Screen",
+        "Breville 54mm",
+        "Espresso Accessories",
+        "Filter Mesh",
+        "Coffee Extraction",
+        "Barista Tools"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES881",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Material": "Food-grade 304 Stainless Steel",
+        "Diameter": "53mm",
+        "Filtration Precision": "150 micron (µm)"
+      }
+    },
+    {
+      "slug": "54mm-bottomless-portafilter-breville",
+      "name": "54mm Bottomless Portafilter with Solid Wood Handle & Precision Filter Basket for Breville Espresso Machines",
+      "url": "/products/54mm-bottomless-portafilter-breville",
+      "price_usd": 36.99,
+      "currency": "USD",
+      "tags": [
+        "Breville 54mm",
+        "Bottomless Portafilter",
+        "Naked Portafilter",
+        "Espresso Accessories",
+        "Coffee Barista Tools"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES881",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Portafilter Type": "54mm Bottomless (Naked)",
+        "Handle Options": "Natural Beech, Classic Walnut, Dark Ebony",
+        "Materials": "304 Stainless Steel, Premium Solid Wood"
+      }
+    },
+    {
+      "slug": "54mm-espresso-shower-screen-breville",
+      "name": "54mm Espresso Shower Screen Replacement for Breville 8 Series (BES870/878/880/840)",
+      "url": "/products/54mm-espresso-shower-screen-breville",
+      "price_usd": 15.99,
+      "currency": "USD",
+      "tags": [
+        "54mm shower screen",
+        "breville replacement parts",
+        "espresso shower mesh",
+        "group head maintenance",
+        "bes870 accessories",
+        "partfixlab"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES881",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Product Type": "Espresso Machine Group Head Shower Screen",
+        "Material": "Premium 304 Food-Grade Stainless Steel",
+        "Actual Outer Diameter": "53mm *(Specially engineered clearance fit for 54mm group heads)",
+        "Center Hole Diameter": "7mm",
+        "Filter hole size": "0.2 mm precision micro-perforations",
+        "Net Weight": "~12.5g"
+      }
+    },
+    {
+      "slug": "54mm-magnetic-espresso-dosing-funnel-ring",
+      "name": "54mm Magnetic Espresso Dosing Funnel Ring (8 Strong Magnets, Anti-Mess & Anti-Flying Powder, Fits Breville Portafilters)",
+      "url": "/products/54mm-magnetic-espresso-dosing-funnel-ring",
+      "price_usd": 17.99,
+      "currency": "USD",
+      "tags": [
+        "54mm dosing funnel",
+        "breville accessories",
+        "espresso dosing ring",
+        "53mm dosing funnel",
+        "coffee distributor tool",
+        "anti flying powder ring",
+        "barista tools",
+        "portafilter funnel"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Compatible Size": "Fits 54mm Portafilters (Inner Diameter: 53mm / 2.09 in)",
+        "Top Diameter": "80 mm / 3.15 in",
+        "Height": "20 mm / 0.79 in",
+        "Net Weight": "70 g / 2.47 oz",
+        "Magnet Count": "8 High-Strength Neodymium Magnets",
+        "Material": "Food-Grade Anodized Aluminum Alloy"
+      }
+    },
+    {
+      "slug": "54mm-silicone-backflush-cleaning-disc",
+      "name": "54mm Silicone Backflush Cleaning Disc (Compatible with Breville 8 Series)",
+      "url": "/products/54mm-silicone-backflush-cleaning-disc",
+      "price_usd": 11.99,
+      "currency": "USD",
+      "tags": [
+        "Cleaning Tools",
+        "Backflush Disc",
+        "54mm Portafilter Maintenance",
+        "Espresso Care"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES881",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Material": "100% Food-Grade Silicone (BPA-Free)",
+        "Diameter": "54 mm (about 2.12 in)",
+        "Color": "Charcoal Gray",
+        "Package Includes": "1 x 54mm Silicone Backflush Disc"
+      }
+    },
+    {
+      "slug": "54mm-silicone-steam-ring-gasket-replacement-fits-breville",
+      "name": "54mm Silicone Steam Ring Group Head Gasket Replacement Fits Breville Espresso Machines",
+      "url": "/products/54mm-silicone-steam-ring-gasket-replacement-fits-breville",
+      "price_usd": 12.99,
+      "currency": "USD",
+      "tags": [
+        "Breville",
+        "54mm gasket",
+        "silicone steam ring",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "espresso machine parts",
+        "group head seal"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES881",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Outer Diameter (OD)": "65 mm",
+        "Inner Diameter (ID)": "48 mm",
+        "Thickness": "8.5 mm"
+      },
+      "not_compatible_with": [
+        "Breville 58mm Commercial / Dual Boiler Machines:",
+        "Breville 51mm / Older 800 Series Machines:"
+      ]
+    },
+    {
+      "slug": "54mm-stainless-steel-espresso-dosing-cup-breville",
+      "name": "54mm Stainless Steel Espresso Dosing Cup | Hands-Free Grinder Compatible Fits Breville 8 Series",
+      "url": "/products/54mm-stainless-steel-espresso-dosing-cup-breville",
+      "price_usd": 29.99,
+      "currency": "USD",
+      "tags": [
+        "54mm Accessories",
+        "Breville Accessories",
+        "Dosing Cup",
+        "Stainless Steel",
+        "Hands-Free Dosing",
+        "Barista Tools",
+        "BES870",
+        "BES878",
+        "BES876"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Material": "Food-Grade 304 Stainless Steel",
+        "Outer Diameter (Top)": "69 mm (2.72 in)",
+        "Height": "69 mm (2.72 in)",
+        "Capacity": "160 ml (Holds up to ~30g ground coffee)",
+        "Gross Weight": "176 g"
+      }
+    },
+    {
+      "slug": "54mm-stainless-steel-portafilter-basket-single-and-double",
+      "name": "54mm Stainless Steel Portafilter Basket | Single & Double Shot Precision Non-Pressurized Filter Cup",
+      "url": "/products/54mm-stainless-steel-portafilter-basket-single-and-double",
+      "price_usd": 12.99,
+      "currency": "USD",
+      "tags": [
+        "54mm filter basket",
+        "single shot basket",
+        "double shot basket",
+        "non-pressurized portafilter",
+        "breville 54mm accessories",
+        "espresso filter cup"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES881",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Inner Diameter": "54mm",
+        "Outer Rim": "Ridge-free / Straight-wall profile",
+        "Material": "304 Stainless Steel"
+      }
+    },
+    {
+      "slug": "54mm-twist-lock-dosing-funnel-grinder-actuator-matte-black",
+      "name": "54mm Twist-Lock Espresso Dosing Funnel - Matte Black",
+      "url": "/products/54mm-twist-lock-dosing-funnel-grinder-actuator-matte-black",
+      "price_usd": 18.99,
+      "currency": "USD",
+      "tags": [
+        "54mm dosing funnel",
+        "espresso dosing ring",
+        "barista express accessories",
+        "matte black coffee tools",
+        "coffee bar setup",
+        "54mm portafilter funnel"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Material Options": "Anodized Aluminum / Solid Stainless Steel",
+        "Available Finishes": "Matte Black, Silver, Stainless Steel",
+        "Size": "54mm (Standard Portafilter Compatibility)"
+      }
+    },
+    {
+      "slug": "58mm-e61-shower-screen-silicone-gasket-kit",
+      "name": "58mm E61 Precision Shower Screen & Food-Grade Silicone Group Gasket Kit",
+      "url": "/products/58mm-e61-shower-screen-silicone-gasket-kit",
+      "price_usd": 15.99,
+      "currency": "USD",
+      "tags": [
+        "E61 Group Head",
+        "Shower Screen",
+        "Silicone Gasket",
+        "58mm Espresso Accessories",
+        "Rocket Replacement Parts",
+        "Barista Tools"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Rocket - Apartamento / Giotto / Mozzafiato",
+          "family": "e61",
+          "brand": "Rocket",
+          "model_codes": [
+            "E61"
+          ],
+          "url": "/machines/rocket-e61"
+        },
+        {
+          "series": "ECM - Synchronika / Classika / Mechanika",
+          "family": "e61",
+          "brand": "ECM",
+          "model_codes": [
+            "E61"
+          ],
+          "url": "/machines/ecm-e61"
+        },
+        {
+          "series": "Lelit - Bianca / Mara X",
+          "family": "e61",
+          "brand": "Lelit",
+          "model_codes": [
+            "E61"
+          ],
+          "url": "/machines/lelit-e61"
+        },
+        {
+          "series": "Profitec - Pro 500 / Pro 600 / Pro 700",
+          "family": "e61",
+          "brand": "Profitec",
+          "model_codes": [
+            "E61"
+          ],
+          "url": "/machines/profitec-e61"
+        },
+        {
+          "series": "Sanremo / Quick Mill / Bezzera",
+          "family": "e61",
+          "brand": "Sanremo",
+          "model_codes": [
+            "E61 Standard"
+          ],
+          "url": "/machines/universal-e61"
+        },
+        {
+          "series": "Other E61 Group Head Machine",
+          "family": "e61",
+          "brand": "Other",
+          "model_codes": [
+            "Contact Support"
+          ],
+          "url": "/machines/e61-other"
+        }
+      ],
+      "fits_model_codes": [
+        "E61",
+        "E61 Standard"
+      ],
+      "specifications": {
+        "Shower Screen Size": "58mm diameter",
+        "Gasket Dimensions": "7.3cm OD / 5.7cm ID",
+        "Materials": "304 Stainless Steel & Food-Grade High-Temp Silicone",
+        "Full Kit": "1x Precision Shower Screen + 1x Red Silicone Gasket",
+        "Shower Screen Only": "1x Precision Shower Screen",
+        "Gaskets Only": "2x Red Silicone Gaskets"
+      }
+    },
+    {
+      "slug": "adjustable-coffee-distributor-53mm-breville",
+      "name": "Adjustable 53mm Coffee Distributor & Leveler | Fits Breville 54mm Portafilter Baskets",
+      "url": "/products/adjustable-coffee-distributor-53mm-breville",
+      "price_usd": 29.99,
+      "currency": "USD",
+      "tags": [
+        "53mm coffee distributor",
+        "breville 54mm accessories",
+        "coffee leveler",
+        "espresso distribution tool",
+        "walnut coffee tools",
+        "barista gear"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES881",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Base Diameter": "53mm (Optimized for Breville 54mm portafilters)",
+        "Materials": "304 Stainless Steel, Aluminum Alloy, Natural Walnut Wood",
+        "Dimensions": "Height 35mm"
+      }
+    },
+    {
+      "slug": "e61-group-head-silicone-gasket-8mm",
+      "name": "E61 Group Head Silicone Gasket 8mm - Food Grade Red Seal (57mm x 73mm)",
+      "url": "/products/e61-group-head-silicone-gasket-8mm",
+      "price_usd": 15.99,
+      "currency": "USD",
+      "tags": [
+        "E61 Group Head",
+        "Silicone Gasket",
+        "Espresso Machine Parts",
+        "8mm Gasket",
+        "Red Silicone Seal",
+        "Barista Accessories",
+        "Replacement Parts"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Rocket - Apartamento / Giotto / Mozzafiato",
+          "family": "e61",
+          "brand": "Rocket",
+          "model_codes": [
+            "E61"
+          ],
+          "url": "/machines/rocket-e61"
+        },
+        {
+          "series": "ECM - Synchronika / Classika / Mechanika",
+          "family": "e61",
+          "brand": "ECM",
+          "model_codes": [
+            "E61"
+          ],
+          "url": "/machines/ecm-e61"
+        },
+        {
+          "series": "Lelit - Bianca / Mara X",
+          "family": "e61",
+          "brand": "Lelit",
+          "model_codes": [
+            "E61"
+          ],
+          "url": "/machines/lelit-e61"
+        },
+        {
+          "series": "Profitec - Pro 500 / Pro 600 / Pro 700",
+          "family": "e61",
+          "brand": "Profitec",
+          "model_codes": [
+            "E61"
+          ],
+          "url": "/machines/profitec-e61"
+        },
+        {
+          "series": "Sanremo / Quick Mill / Bezzera",
+          "family": "e61",
+          "brand": "Sanremo",
+          "model_codes": [
+            "E61 Standard"
+          ],
+          "url": "/machines/universal-e61"
+        },
+        {
+          "series": "Other E61 Group Head Machine",
+          "family": "e61",
+          "brand": "Other",
+          "model_codes": [
+            "Contact Support"
+          ],
+          "url": "/machines/e61-other"
+        }
+      ],
+      "fits_model_codes": [
+        "E61",
+        "E61 Standard"
+      ],
+      "specifications": {
+        "Outer Diameter (OD)": "73 mm",
+        "Inner Diameter (ID)": "57 mm",
+        "Thickness": "8 mm",
+        "Weight": "16 g",
+        "Material": "Food-Grade Silicone",
+        "Color": "Red"
+      }
+    },
+    {
+      "slug": "lower-burr-felt-washer-breville-sage-grinders-sp0001575-8-pack",
+      "name": "Lower Burr Felt Washer for Breville & Sage Grinders (8-Pack) – Fits SP0001575",
+      "url": "/products/lower-burr-felt-washer-breville-sage-grinders-sp0001575-8-pack",
+      "price_usd": 11.99,
+      "currency": "USD",
+      "tags": [
+        "Replacement Felt Washer",
+        "SP0001575 Compatible",
+        "Grinder Maintenance",
+        "Lower Burr Seal",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BCG820",
+        "Wool Washer",
+        "8-Pack"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Oracle / Oracle Touch",
+          "family": "other",
+          "brand": "PartFixLab",
+          "model_codes": [
+            "BES980",
+            "BES980XL",
+            "BES990",
+            "BES990BSS"
+          ],
+          "url": "/machines/bes980"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES980",
+        "BES980XL",
+        "BES990",
+        "BES990BSS",
+        "BES881"
+      ],
+      "specifications": {
+        "Quantity": "8 wool felt washers",
+        "Outer Diameter": "23 mm (0.91 in)",
+        "Inner Diameter": "19 mm (0.75 in)",
+        "Thickness": "6 mm (0.24 in)",
+        "Weight per Washer": "~1.5 g (0.05 oz)",
+        "Material": "100% wool felt"
+      }
+    },
+    {
+      "slug": "magnetic-puck-screen-removal-tool",
+      "name": "Magnetic Puck Screen Removal Tool - Handheld Espresso Puck Screen Lifter",
+      "url": "/products/magnetic-puck-screen-removal-tool",
+      "price_usd": 16.95,
+      "currency": "USD",
+      "tags": [
+        "Espresso Tools",
+        "Puck Screen Tool",
+        "Magnetic Puck Lifter",
+        "Espresso Accessories",
+        "Barista Tools",
+        "51mm 53mm 58mm Puck Screen",
+        "Coffee Bar Setup"
+      ],
+      "universal_fit": true,
+      "fits": [],
+      "fits_model_codes": [],
+      "specifications": {
+        "Weight": "14g (Ultra-lightweight & compact)",
+        "Available Colors": "Matte Black / Satin Silver"
+      }
+    },
+    {
+      "slug": "mhw-3bomber-yu-series-impact-tamper",
+      "name": "MHW-3BOMBER YU Series Auto-Leveling Impact Tamper (53.3mm)",
+      "url": "/products/mhw-3bomber-yu-series-impact-tamper",
+      "price_usd": 99,
+      "currency": "USD",
+      "tags": [
+        "MHW-3BOMBER",
+        "Espresso Tamper",
+        "Auto-Leveling",
+        "Constant Pressure",
+        "Barista Tools",
+        "53.3mm Accessories",
+        "Breville Compatible"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Bambino",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES450"
+          ],
+          "url": "/machines/bes450"
+        },
+        {
+          "series": "Bambino Plus",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES500",
+            "BEP501"
+          ],
+          "url": "/machines/bes500"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        },
+        {
+          "series": "Barista Express Old Edition",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES860",
+            "BES860XL"
+          ],
+          "url": "/machines/bes860"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES450",
+        "BES500",
+        "BEP501",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL",
+        "BES860",
+        "BES860XL"
+      ],
+      "specifications": {
+        "Brand": "MHW-3BOMBER",
+        "Base Types Available": "53.35mm",
+        "Base Pattern": "Ripple (Concentric Grooves)"
+      }
+    },
+    {
+      "slug": "stainless-steel-coffee-bean-dosing-cup-tray",
+      "name": "Premium Stainless Steel Coffee Bean Dosing Tray – Ergonomic Weighing Dish for Espresso & Pour Over",
+      "url": "/products/stainless-steel-coffee-bean-dosing-cup-tray",
+      "price_usd": 14.99,
+      "currency": "USD",
+      "tags": [
+        "coffee dosing cup",
+        "coffee scale tray",
+        "espresso accessories",
+        "coffee bean vessel",
+        "rdt coffee tool",
+        "barista tools",
+        "304 stainless steel",
+        "shatterproof coffee tray"
+      ],
+      "universal_fit": true,
+      "fits": [],
+      "fits_model_codes": [],
+      "specifications": {
+        "Product Type": "Coffee Bean Dosing Tray / Dish",
+        "Material": "Food-Grade 304 Stainless Steel"
+      }
+    },
+    {
+      "slug": "walnut-wood-wdt-tool-espresso-distribution-tool",
+      "name": "Premium Walnut Wood WDT Tool & Stand Set",
+      "url": "/products/walnut-wood-wdt-tool-espresso-distribution-tool",
+      "price_usd": 24.99,
+      "currency": "USD",
+      "tags": [
+        "WDT Tool",
+        "Espresso Distribution Tool",
+        "Coffee Accessories",
+        "Barista Tools",
+        "Walnut Wood"
+      ],
+      "universal_fit": true,
+      "fits": [],
+      "fits_model_codes": [],
+      "specifications": {
+        "Needle Count": "8 Pcs"
+      }
+    },
+    {
+      "slug": "silicone-cleaning-bellows-lid-delonghi-ec9155-baratza-wpm",
+      "name": "Silicone Cleaning Bellows Lid with Stainless Steel Cap for DeLonghi EC9155/EC9255, Baratza & WPM Hopper (Bellows Only)",
+      "url": "/products/silicone-cleaning-bellows-lid-delonghi-ec9155-baratza-wpm",
+      "price_usd": 29.99,
+      "currency": "USD",
+      "tags": [
+        "Baratza Accessories",
+        "DeLonghi EC9155 Accessories",
+        "DeLonghi EC9255 Accessories",
+        "WPM Accessories",
+        "Coffee Grinder Bellows",
+        "Single Dose Bellows Lid",
+        "Zero Retention Bellows",
+        "Espresso Accessories",
+        "Grinder Hopper Lid"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "La Specialista Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9155"
+          ],
+          "url": "/machines/ec9155"
+        },
+        {
+          "series": "La Specialista Arte Evo",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9255"
+          ],
+          "url": "/machines/ec9255"
+        },
+        {
+          "series": "La Specialista Prestigio",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9335"
+          ],
+          "url": "/machines/ec9335"
+        },
+        {
+          "series": "La Specialista Maestro",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9665"
+          ],
+          "url": "/machines/ec9665"
+        },
+        {
+          "series": "La Specialista Maestro Cold Brew",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9865"
+          ],
+          "url": "/machines/ec9865"
+        }
+      ],
+      "fits_model_codes": [
+        "EC9155",
+        "EC9255",
+        "EC9335",
+        "EC9665",
+        "EC9865"
+      ],
+      "specifications": {
+        "Material": "Food-Grade Silicone + 304 Stainless Steel",
+        "Net Weight": "206g (7.2 oz)",
+        "Outer Diameter": "15 cm / 5.9 in",
+        "Depth": "4.4 cm / 1.7 in",
+        "Maintenance": "Hand wash with warm water",
+        "DeLonghi": "La Specialista Arte Series (EC9155 / EC9255)",
+        "Baratza": "Encore, Virtuoso+, Vario, Sette series",
+        "WPM": "ZD-10, ZD-15, ZD-17 series",
+        "Dimensions": "15 cm (5.9 in) outer diameter, 4.4 cm (1.7 in) compression depth."
+      }
+    },
+    {
+      "slug": "delonghi-eco310-ec155-shower-screen-gasket-kit",
+      "name": "Silicone Group Head Gasket & Shower Screen Kit for De'Longhi ECP3420, Stilosa EC260, ECO310, EC155",
+      "url": "/products/delonghi-eco310-ec155-shower-screen-gasket-kit",
+      "price_usd": 14.99,
+      "currency": "USD",
+      "tags": [
+        "delonghi parts",
+        "shower screen",
+        "group head gasket",
+        "silicone seal",
+        "eco310",
+        "ec155",
+        "ec221",
+        "espresso machine repair",
+        "water leak fix"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Stilosa",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC260BK"
+          ],
+          "url": "/machines/ec260bk"
+        },
+        {
+          "series": "ECP Series",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "ECP3420",
+            "ECP3630"
+          ],
+          "url": "/machines/ecp3420"
+        },
+        {
+          "series": "Classic EC",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC155",
+            "EC155M",
+            "EC702",
+            "EC221",
+            "ECO310"
+          ],
+          "url": "/machines/ec155"
+        }
+      ],
+      "fits_model_codes": [
+        "EC260BK",
+        "ECP3420",
+        "ECP3630",
+        "EC155",
+        "EC155M",
+        "EC702",
+        "EC221",
+        "ECO310"
+      ],
+      "specifications": {
+        "Group Head Gasket": "Food-Grade Silicone — 73mm / 2.87\" — De'Longhi 51mm Classic Series",
+        "Shower Screen": "Premium Stainless Steel — 50.5mm / 1.99\" — De'Longhi 51mm Classic Series",
+        "Fixing Screw": "Stainless Steel — M4 Standard — De'Longhi 51mm Classic Series"
+      },
+      "not_compatible_with": [
+        "De'Longhi Dedica series EC680/EC685/EC785/EC885",
+        "La Specialista series",
+        "Magnifica automatic machines"
+      ]
+    },
+    {
+      "slug": "silicone-hopper-gasket-compatible-with-baratza-encore-virtuoso",
+      "name": "Silicone Hopper Gasket Compatible with Baratza Encore & Virtuoso Grinders (Multi-Pack)",
+      "url": "/products/silicone-hopper-gasket-compatible-with-baratza-encore-virtuoso",
+      "price_usd": 13.99,
+      "currency": "USD",
+      "tags": [
+        "Baratza",
+        "Baratza Encore",
+        "Baratza Encore ESP",
+        "Baratza Virtuoso",
+        "Baratza Virtuoso+",
+        "Baratza Maestro",
+        "Baratza Preciso",
+        "Hopper Gasket",
+        "Silicone Seal",
+        "Grinder Parts",
+        "6766",
+        "SP0101735",
+        "6066",
+        "SP0101221",
+        "Multi-Pack"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Encore",
+          "family": "other",
+          "brand": "PartFixLab",
+          "model_codes": [
+            "ZCG485"
+          ],
+          "url": "/machines/encore"
+        },
+        {
+          "series": "Encore ESP / ESP Pro",
+          "family": "other",
+          "brand": "PartFixLab",
+          "model_codes": [
+            "ZCG495"
+          ],
+          "url": "/machines/encore-esp"
+        },
+        {
+          "series": "Virtuoso / Virtuoso+",
+          "family": "other",
+          "brand": "PartFixLab",
+          "model_codes": [
+            "ZCG586",
+            "ZCG587"
+          ],
+          "url": "/machines/virtuoso"
+        },
+        {
+          "series": "Preciso",
+          "family": "other",
+          "brand": "PartFixLab",
+          "model_codes": [
+            "ZCG685"
+          ],
+          "url": "/machines/preciso"
+        },
+        {
+          "series": "Maestro / Maestro Plus",
+          "family": "other",
+          "brand": "PartFixLab",
+          "model_codes": [
+            "ZCG480",
+            "ZCG580"
+          ],
+          "url": "/machines/maestro"
+        }
+      ],
+      "fits_model_codes": [
+        "ZCG485",
+        "ZCG495",
+        "ZCG586",
+        "ZCG587",
+        "ZCG685",
+        "ZCG480",
+        "ZCG580"
+      ],
+      "specifications": {
+        "Replaces OEM Part Numbers": "6766, SP0101735, 6066, SP0101221",
+        "Material": "Food-grade silicone",
+        "Color": "Black",
+        "Inner Diameter": "34.8 mm (1.37 in)",
+        "Outer Diameter": "39.1 mm (1.54 in)",
+        "Height / Thickness": "9.1 mm (0.36 in)"
+      }
+    },
+    {
+      "slug": "breville-top-mat-bes870-bes880",
+      "name": "Silicone Top Mat for Breville Barista Express & Touch (BES870 / BES880)",
+      "url": "/products/breville-top-mat-bes870-bes880",
+      "price_usd": 18.99,
+      "currency": "USD",
+      "tags": [
+        "Breville Accessories",
+        "Barista Express",
+        "Barista Touch",
+        "Silicone Mat",
+        "Coffee Station",
+        "BES870",
+        "BES880",
+        "Drip Mat",
+        "Protection Mat"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES880"
+      ],
+      "specifications": {
+        "Material": "Food-Grade Silicone (BPA-Free)",
+        "Dimensions": "280 mm x 235 mm (Hopper Cutout: 110 mm)",
+        "Color Options": "Matte Black / Slate Gray",
+        "Care Instructions": "Hand wash with warm soapy water or wipe clean"
+      }
+    },
+    {
+      "slug": "breville-single-dose-hopper-bellows-bes870-bes878-bes880",
+      "name": "Single Dose Hopper with Silicone Bellows for Breville Barista Series & Smart Grinder Pro (BES870 / BES878 / BES880 / BCG820)",
+      "url": "/products/breville-single-dose-hopper-bellows-bes870-bes878-bes880",
+      "price_usd": 28.99,
+      "currency": "USD",
+      "tags": [
+        "Breville",
+        "Sage",
+        "Single Dose Hopper",
+        "Silicone Bellows",
+        "Zero Retention",
+        "Grinder Mod",
+        "BES870",
+        "BES875",
+        "BES876",
+        "BES878",
+        "BES880",
+        "BES881",
+        "BCG820",
+        "Gastroback 42642"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880"
+      ],
+      "specifications": {
+        "Compatible with Gastroback": "Design Espresso Advanced Pro GS (42642)",
+        "Hopper Base": "115 mm (4.53 in) outer diameter × 58 mm (2.28 in) height | ~42 g (1.48 oz)",
+        "Locking Ring": "78 mm (3.07 in) diameter × 22 mm (0.87 in) height | ~7 g (0.25 oz)",
+        "Total Weight": "~142 g (5.01 oz)",
+        "Included": "1 × PETG safety locking ring, 1 × hopper base, 1 × silicone bellows, 1 × lid (walnut or aluminum)"
+      }
+    },
+    {
+      "slug": "delonghi-steam-wand-nozzle-upgrade",
+      "name": "Stainless Steel Steam Wand Nozzle Upgrade for De'Longhi Espresso Machines (EC680/EC685, ECP3420, EC9335)",
+      "url": "/products/delonghi-steam-wand-nozzle-upgrade",
+      "price_usd": 17.99,
+      "currency": "USD",
+      "tags": [
+        "DeLonghi Accessories",
+        "Steam Wand Nozzle",
+        "Espresso Mods",
+        "Barista Tools",
+        "Milk Frothing",
+        "EC680",
+        "EC685",
+        "ECP3420",
+        "304 Stainless Steel",
+        "Latte Art"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Dedica",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC680"
+          ],
+          "url": "/machines/ec680"
+        },
+        {
+          "series": "Dedica Deluxe",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC685"
+          ],
+          "url": "/machines/ec685"
+        },
+        {
+          "series": "Dedica Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC785",
+            "EC885"
+          ],
+          "url": "/machines/ec785"
+        },
+        {
+          "series": "Stilosa",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC260BK"
+          ],
+          "url": "/machines/ec260bk"
+        },
+        {
+          "series": "ECP Series",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "ECP3420",
+            "ECP3630"
+          ],
+          "url": "/machines/ecp3420"
+        },
+        {
+          "series": "La Specialista Arte",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9155"
+          ],
+          "url": "/machines/ec9155"
+        },
+        {
+          "series": "La Specialista Arte Evo",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9255"
+          ],
+          "url": "/machines/ec9255"
+        },
+        {
+          "series": "La Specialista Prestigio",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9335"
+          ],
+          "url": "/machines/ec9335"
+        },
+        {
+          "series": "La Specialista Maestro",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9665"
+          ],
+          "url": "/machines/ec9665"
+        },
+        {
+          "series": "La Specialista Touch",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9455"
+          ],
+          "url": "/machines/ec9455"
+        },
+        {
+          "series": "La Specialista Opera",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9115"
+          ],
+          "url": "/machines/ec9115"
+        },
+        {
+          "series": "La Specialista Maestro Cold Brew",
+          "family": "delonghi",
+          "brand": "De'Longhi",
+          "model_codes": [
+            "EC9865"
+          ],
+          "url": "/machines/ec9865"
+        }
+      ],
+      "fits_model_codes": [
+        "EC680",
+        "EC685",
+        "EC785",
+        "EC260BK",
+        "ECP3420",
+        "ECP3630",
+        "EC885",
+        "EC9155",
+        "EC9255",
+        "EC9335",
+        "EC9665",
+        "EC9455",
+        "EC9115",
+        "EC9865"
+      ],
+      "not_compatible_with": [
+        "smooth",
+        "non-notched steam wands",
+        "commercial units"
+      ]
+    },
+    {
+      "slug": "breville-steam-wand-tip-upgrade",
+      "name": "Stainless Steel Steam Wand Tip Upgrade for Breville 8 Series, Infuser & Duo-Temp Pro (3-Hole / 4-Hole)",
+      "url": "/products/breville-steam-wand-tip-upgrade",
+      "price_usd": 15.99,
+      "currency": "USD",
+      "tags": [
+        "breville steam tip",
+        "steam wand replacement",
+        "breville accessories",
+        "3 hole steam tip",
+        "4 hole steam tip",
+        "milk frothing upgrade",
+        "barista express upgrade",
+        "bambino plus accessories",
+        "304 stainless steel",
+        "partfixlab"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Infuser",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES840",
+            "BES840XL"
+          ],
+          "url": "/machines/bes840xl"
+        },
+        {
+          "series": "Duo-Temp Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES810",
+            "BES810BSS",
+            "BES810XL"
+          ],
+          "url": "/machines/bes810"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES876",
+        "BES840",
+        "BES840XL",
+        "BES810",
+        "BES810BSS",
+        "BES810XL"
+      ],
+      "specifications": {
+        "Material": "Food-Grade 304 Stainless Steel",
+        "Height": "23 mm",
+        "Body Diameter": "12 mm",
+        "Thread Type": "Standard 8.3 mm male thread (5 mm thread length)",
+        "Single Hole Size": "1.0 mm",
+        "Hole Options": "3-Hole (Beginner Friendly) / 4-Hole (Pro Fast Frothing)"
+      }
+    },
+    {
+      "slug": "ultimate-silicone-coffee-machine-mat-barista-station-organizer",
+      "name": "Ultimate Silicone Coffee Machine Mat & Barista Station Organizer",
+      "url": "/products/ultimate-silicone-coffee-machine-mat-barista-station-organizer",
+      "price_usd": 19.99,
+      "currency": "USD",
+      "tags": [
+        "Coffee Mat",
+        "Barista Station",
+        "Coffee Bar Accessories",
+        "Silicone Coffee Mat",
+        "Tamper Station",
+        "Countertop Protector"
+      ],
+      "universal_fit": true,
+      "fits": [],
+      "fits_model_codes": [],
+      "specifications": {
+        "Material": "Heavy-Duty Silicone",
+        "Weight": "18.7 ounces (530 grams) for the large standard size"
+      }
+    },
+    {
+      "slug": "upper-burr-silicone-seal-breville-grinder",
+      "name": "Upper Burr Silicone Seal Ring for Breville Espresso Grinders (Anti-Retention Gasket, Multi-Pack)",
+      "url": "/products/upper-burr-silicone-seal-breville-grinder",
+      "price_usd": 14.99,
+      "currency": "USD",
+      "tags": [
+        "Breville",
+        "Sage",
+        "Grinder Parts",
+        "Upper Burr Seal",
+        "Barista Express",
+        "Barista Pro",
+        "Barista Touch",
+        "Smart Grinder Pro",
+        "Single Dose Mod",
+        "Silicone Gasket"
+      ],
+      "universal_fit": false,
+      "fits": [
+        {
+          "series": "Barista Express",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES870",
+            "BES870XL"
+          ],
+          "url": "/machines/bes870"
+        },
+        {
+          "series": "Barista Pro",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES878"
+          ],
+          "url": "/machines/bes878"
+        },
+        {
+          "series": "Barista Touch",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES880"
+          ],
+          "url": "/machines/bes880"
+        },
+        {
+          "series": "Barista Express Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES876"
+          ],
+          "url": "/machines/bes876"
+        },
+        {
+          "series": "Barista Touch Impress",
+          "family": "breville",
+          "brand": "Breville",
+          "model_codes": [
+            "BES881"
+          ],
+          "url": "/machines/bes881"
+        }
+      ],
+      "fits_model_codes": [
+        "BES870",
+        "BES870XL",
+        "BES878",
+        "BES880",
+        "BES876",
+        "BES881"
+      ]
+    },
+    {
+      "slug": "walnut-wood-espresso-bean-dosing-cellar-stand-set",
+      "name": "Walnut Wood Espresso Bean Dosing Cellar & Stand Set with One-Way Degassing Valves",
+      "url": "/products/walnut-wood-espresso-bean-dosing-cellar-stand-set",
+      "price_usd": 49.99,
+      "currency": "USD",
+      "tags": [
+        "Coffee Dosing Cellar",
+        "Espresso Bean Storage",
+        "Walnut Coffee Accessories",
+        "Single Dose Tubes",
+        "Barista Workflow",
+        "Coffee Station Organizer"
+      ],
+      "universal_fit": true,
+      "fits": [],
+      "fits_model_codes": [],
+      "specifications": {
+        "Rack Material": "Heavy-Duty Matte Black Iron/Steel"
+      }
+    },
+    {
+      "slug": "whisper-quiet-silicone-espresso-knock-box-tamping-station",
+      "name": "Whisper-Quiet Silicone Espresso Knock Box & Tamping Station | Anti-Slip Coffee Grounds Waste Bin",
+      "url": "/products/whisper-quiet-silicone-espresso-knock-box-tamping-station",
+      "price_usd": 29.99,
+      "currency": "USD",
+      "tags": [
+        "whisper-quiet knock box",
+        "non-slip coffee waste bin",
+        "espresso tamping station",
+        "quiet barista accessories",
+        "shock-absorbing knock box",
+        "dishwasher safe coffee tools",
+        "coffee bar organizer",
+        "54mm portafilter accessory"
+      ],
+      "universal_fit": true,
+      "fits": [],
+      "fits_model_codes": [],
+      "specifications": {
+        "Material": "100% Premium Food-Grade Silicone (BPA-Free, -40°C to 260°C heat-resistant)"
+      }
+    }
+  ]
+}

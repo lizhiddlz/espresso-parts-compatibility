@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Espresso Machine Parts Compatibility & Dimensions"
+abstract: >-
+  Machine-to-part fitment and measured dimensions for aftermarket espresso
+  replacement parts. Maps 35 machine series and their model codes (Breville,
+  De'Longhi, E61 commercial) to the 34 parts confirmed to fit them, with
+  dimensional data where it can be read confidently, and explicit
+  non-compatibility statements where the seller declared them. All compatibility
+  claims are declared by the seller; nothing is inferred.
+authors:
+  - name: "PartFixLab"
+    website: "https://partfixlab.com"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: "CC-BY-4.0"
+url: "https://partfixlab.com/compatibility"
+keywords:
+  - espresso
+  - coffee machine parts
+  - group head gasket
+  - portafilter basket
+  - Breville
+  - DeLonghi
+  - E61
+  - compatibility
+  - fitment

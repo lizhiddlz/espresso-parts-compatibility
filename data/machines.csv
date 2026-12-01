@@ -1,0 +1,36 @@
+series,family,brand,model_codes,model_codes_raw,part_count,machine_url,placeholder,as_of
+Bambino,breville,Breville,BES450,BES450,11,https://partfixlab.com/machines/bes450,false,2026-12-01
+Bambino Plus,breville,Breville,BES500; BEP501,BES500; BEP501,11,https://partfixlab.com/machines/bes500,false,2026-12-01
+Barista Express,breville,Breville,BES870; BES870XL,BES870; BES870XL,17,https://partfixlab.com/machines/bes870,false,2026-12-01
+Barista Express Impress,breville,Breville,BES876,BES876,12,https://partfixlab.com/machines/bes876,false,2026-12-01
+Barista Express Old Edition,breville,Breville,BES860; BES860XL,BES860; BES860XL,12,https://partfixlab.com/machines/bes860,false,2026-12-01
+Barista Pro,breville,Breville,BES878,BES878,16,https://partfixlab.com/machines/bes878,false,2026-12-01
+Barista Touch,breville,Breville,BES880,BES880,16,https://partfixlab.com/machines/bes880,false,2026-12-01
+Barista Touch Impress,breville,Breville,BES881,BES881,9,https://partfixlab.com/machines/bes881,false,2026-12-01
+Duo-Temp Pro,breville,Breville,BES810; BES810BSS; BES810XL,BES810; BES810BSS; BES810XL,12,https://partfixlab.com/machines/bes810,false,2026-12-01
+Infuser,breville,Breville,BES840; BES840XL,BES840; BES840XL,12,https://partfixlab.com/machines/bes840xl,false,2026-12-01
+Classic EC,delonghi,De'Longhi,EC155; EC155M; EC702; EC221; ECO310,EC155; EC155M; EC702; EC221; ECO310,3,https://partfixlab.com/machines/ec155,false,2026-12-01
+Dedica,delonghi,De'Longhi,EC680,EC680,4,https://partfixlab.com/machines/ec680,false,2026-12-01
+Dedica Arte,delonghi,De'Longhi,EC785; EC885,EC785; EC885,4,https://partfixlab.com/machines/ec785,false,2026-12-01
+Dedica Deluxe,delonghi,De'Longhi,EC685,EC685,4,https://partfixlab.com/machines/ec685,false,2026-12-01
+ECP Series,delonghi,De'Longhi,ECP3420; ECP3630,ECP3420; ECP3630,4,https://partfixlab.com/machines/ecp3420,false,2026-12-01
+La Specialista Arte,delonghi,De'Longhi,EC9155,EC9155,5,https://partfixlab.com/machines/ec9155,false,2026-12-01
+La Specialista Arte Evo,delonghi,De'Longhi,EC9255,EC9255,5,https://partfixlab.com/machines/ec9255,false,2026-12-01
+La Specialista Maestro,delonghi,De'Longhi,EC9665,EC9665,5,https://partfixlab.com/machines/ec9665,false,2026-12-01
+La Specialista Maestro Cold Brew,delonghi,De'Longhi,EC9865,EC9865,5,https://partfixlab.com/machines/ec9865,false,2026-12-01
+La Specialista Opera,delonghi,De'Longhi,EC9115,EC9115,4,https://partfixlab.com/machines/ec9115,false,2026-12-01
+La Specialista Prestigio,delonghi,De'Longhi,EC9335,EC9335,5,https://partfixlab.com/machines/ec9335,false,2026-12-01
+La Specialista Touch,delonghi,De'Longhi,EC9455,EC9455,4,https://partfixlab.com/machines/ec9455,false,2026-12-01
+Stilosa,delonghi,De'Longhi,EC260BK,EC260BK,4,https://partfixlab.com/machines/ec260bk,false,2026-12-01
+ECM - Synchronika / Classika / Mechanika,e61,ECM,E61,E61,2,https://partfixlab.com/machines/ecm-e61,false,2026-12-01
+Lelit - Bianca / Mara X,e61,Lelit,E61,E61,2,https://partfixlab.com/machines/lelit-e61,false,2026-12-01
+Other E61 Group Head Machine,e61,Other,,Contact Support,2,https://partfixlab.com/machines/e61-other,true,2026-12-01
+Profitec - Pro 500 / Pro 600 / Pro 700,e61,Profitec,E61,E61,2,https://partfixlab.com/machines/profitec-e61,false,2026-12-01
+Rocket - Apartamento / Giotto / Mozzafiato,e61,Rocket,E61,E61,2,https://partfixlab.com/machines/rocket-e61,false,2026-12-01
+Sanremo / Quick Mill / Bezzera,e61,Sanremo,E61 Standard,E61 Standard,2,https://partfixlab.com/machines/universal-e61,false,2026-12-01
+Encore,other,PartFixLab,ZCG485,ZCG485,1,https://partfixlab.com/machines/encore,false,2026-12-01
+Encore ESP / ESP Pro,other,PartFixLab,ZCG495,ZCG495,1,https://partfixlab.com/machines/encore-esp,false,2026-12-01
+Maestro / Maestro Plus,other,PartFixLab,ZCG480; ZCG580,ZCG480; ZCG580,1,https://partfixlab.com/machines/maestro,false,2026-12-01
+Oracle / Oracle Touch,other,PartFixLab,BES980; BES980XL; BES990; BES990BSS,BES980; BES980XL; BES990; BES990BSS,1,https://partfixlab.com/machines/bes980,false,2026-12-01
+Preciso,other,PartFixLab,ZCG685,ZCG685,1,https://partfixlab.com/machines/preciso,false,2026-12-01
+Virtuoso / Virtuoso+,other,PartFixLab,ZCG586; ZCG587,ZCG586; ZCG587,1,https://partfixlab.com/machines/virtuoso,false,2026-12-01
